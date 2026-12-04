@@ -16,18 +16,18 @@ JavaScript et Three.js, sans framework ni étape de build. Plus de 40 projets en
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages&logoColor=white)
 
-## 🎮 Simulateurs 3D phares
+## 🎮 Jeux 3D phares
 
 | Jeu | En bref | Jouer |
 |---|---|---|
-| **Grandes Lignes** | Conduite ferroviaire : vraies gares françaises, signalisation BAL/TVM, KVB, VACMA | [▶](https://yoannservices.github.io/grandes-lignes/) |
 | **Cap Libre** | Monde ouvert sur une île de 8 km, 11 véhicules (voitures, hélicos, avions, drone) | [▶](https://yoannservices.github.io/cap-libre/) |
-| **Premier Départ** | Sapeur-pompier : FPT, EPA, VSAV, feux d'immeuble, secours à personne | [▶](https://yoannservices.github.io/premier-depart/) |
+| **Versant** | Monde ouvert en montagne : snowboard, ski, wingsuit, snowpark et défis | [▶](https://yoannservices.github.io/versant/) |
+| **Point de Corde** | Formule 1 : course contre 19 pilotes IA, arrêts aux stands, pneus, dégâts, météo, championnat | [▶](https://yoannservices.github.io/point-de-corde/) |
 | **Piste 36** | Simulateur de vol : F-35B, relief, météo | [▶](https://yoannservices.github.io/piste-36/) |
-| **Signal Faible** | Drone FPV : acro, rates Betaflight, propwash, courses | [▶](https://yoannservices.github.io/signal-faible/) |
-| **Front de Taille** | Carrière : terrain déformable, tir de mine, 5 engins de chantier | [▶](https://yoannservices.github.io/front-de-taille/) |
+| **Crépuscule** | Tir de précision relaxant : cibles à plus de 2 km, chute de balle réaliste | [▶](https://yoannservices.github.io/crepuscule/) |
+| **Secteur 7** | FPS d'entraînement : stand de 120 m, halls de combat, cibles robots | [▶](https://yoannservices.github.io/secteur-7/) |
 
-➡️ Et aussi : MotoGP, rallye, drift, trottinette, VTT, ski et wingsuit, bus, déneigeuse… [la liste complète est sur le hub](https://yoannservices.github.io/).
+➡️ Et aussi : trains, sapeur-pompier, drone FPV, carrière, MotoGP, rallye, drift, trottinette, VTT, bus, déneigeuse… [la liste complète est sur le hub](https://yoannservices.github.io/).
 
 ## 🧰 Outils web
 
