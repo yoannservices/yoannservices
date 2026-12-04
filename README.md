@@ -12,8 +12,6 @@ JavaScript et Three.js, sans framework ni étape de build. Plus de 40 projets en
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Lua](https://img.shields.io/badge/Roblox_Luau-00A2FF?logo=roblox&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages&logoColor=white)
 
 ## 🎮 Jeux 3D phares
